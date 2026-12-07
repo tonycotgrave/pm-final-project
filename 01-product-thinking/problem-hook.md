@@ -1,6 +1,6 @@
 # Problem Hook & Value Proposition, Module 1
 
-- **Chosen Scenario:** RouteLogic Velocity (B2B)
+**Chosen Scenario:** RouteLogic Velocity (B2B)
 
 Making assumptions based on the limited scenario information.
 

@@ -2,6 +2,8 @@
 
 - **Scenario:** RouteLogic Velocity (B2B)
 
+Making assumptions based on the limited scenario information.
+
 ## Strategic crisis
 RouteLogic risks losing its competitive position as declining frontline adoption and increasing platform complexity drive enterprise customers towards leaner competitors. With its largest enterprise account already trialling an alternative, customer retention, recurring revenue and future growth are under threat.
 

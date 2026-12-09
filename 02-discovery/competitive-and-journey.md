@@ -29,4 +29,4 @@ This process is reconstructed from UXR-01 and BUG-2055. The subsequent record-ke
 "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
 
 BUG-2055 (High) corroborates the three-screen delivery completion process and identifies it as a leading frontline complaint driving off-platform workarounds.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/journey-map.html
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** [02-discovery/journey-map.html](https://tonycotgrave.github.io/pm-final-project/02-discovery/journey-map.html)

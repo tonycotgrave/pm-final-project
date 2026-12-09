@@ -7,6 +7,8 @@
 ## Responses
 # Competitive Analysis & Journey Map (Module 2)
 
+# Competitive Analysis & Journey Map (Module 2)
+
 ## Responses
 - **Role, who are you solving for? (the specific user segment or profile):** A frontline delivery driver who relies on RouteLogic to complete assigned deliveries and record delivery progress during everyday fleet operations.
 - **Goal, what is this user ultimately trying to achieve?:** Complete and record deliveries quickly, accurately and reliably, without unnecessary administrative effort interrupting the delivery workflow.
@@ -27,5 +29,4 @@ This process is reconstructed from UXR-01 and BUG-2055. The subsequent record-ke
 "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
 
 BUG-2055 (High) corroborates the three-screen delivery completion process and identifies it as a leading frontline complaint driving off-platform workarounds.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _(not filled in)_
-
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/journey-map.html
